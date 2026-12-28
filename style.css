@@ -1,9 +1,20 @@
-body {
+body{
+    background-color: darkorange;
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
-#Title {
-   
+#titulo {
+    color: blue;
+    display: flex;
+    align-items: center;
 }
 
+#botao{
+    display: flex;
+    align-items: center;
+   margin: 25px;
+   padding: 25px;
+   border-radius: 25px;
+}
