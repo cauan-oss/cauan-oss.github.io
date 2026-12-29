@@ -1,20 +1,49 @@
 body{
-    background-color: darkorange;
+    background-color: #8A94A6;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    display: inline-block;
+    margin: 100px;
+    width: 1550px;
+    
+   
 }
 
 #titulo {
-    color: blue;
+    color: #F0F4F8;
     display: flex;
-    align-items: center;
+    justify-content: center ;
 }
 
-#botao{
+
+
+header {
+ 
+}
+
+article {
+    background-color: #090A0F;
+    font-family: sans-serif;
+    color:  #F0F4F8;
     display: flex;
+    flex-direction: column;
     align-items: center;
-   margin: 25px;
+    border-radius: 25px;
+    margin-left: 250px;
+    margin-right: 250px;
+    padding: 100px;
+}
+
+#button {
+   background-color: #00F0FF;
+   position: fixed;
+   left: 720px;
+   margin-top: 25px;
    padding: 25px;
    border-radius: 25px;
+}
+
+footer {
+   
 }
